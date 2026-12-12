@@ -1,0 +1,8 @@
+{
+  "matching_threshold": 0.70,
+  "recovery_threshold": 0.20,
+  "tfidf_weight": 0.05,
+  "use_cache": true,
+  "default_input_dir": "inputs",
+  "default_output_dir": "outputs"
+}

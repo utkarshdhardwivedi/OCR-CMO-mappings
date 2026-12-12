@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project specific caches and temporary files
+temp/
+temp_extracted/
+uploads/
+uploads_test/
+uploads.zip
+.qodo/
+.pytest_cache/
+
+# Developer scratch files and backups
+scratch/
+excluded_files/
+*.md
+!README.md
+
+# Inputs and Outputs (handled at run-time)
+inputs/*
+!inputs/.gitkeep
+outputs/*
+!outputs/.gitkeep

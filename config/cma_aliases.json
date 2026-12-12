@@ -1,0 +1,350 @@
+{
+  "Domestic Sale": [
+    "domestic sale",
+    "domestic sales",
+    "sales domestic",
+    "revenue from operations",
+    "freight & handling income",
+    "freight and handling income",
+    "sale of services"
+  ],
+  "Total Cost of Sales": [
+    "total cost of sales",
+    "cost of sales",
+    "cost of goods sold",
+    "cogs"
+  ],
+  "Freight & Handling Expenses": [
+    "freight & handling expenses",
+    "freight and handling",
+    "freight charges",
+    "handling charges",
+    "freight expenses"
+  ],
+  "Vehicle Running Expenses": [
+    "vehicle running expenses",
+    "vehicle running",
+    "motor vehicle expenses",
+    "vehicle maintenance",
+    "vehicle running & maintenance"
+  ],
+  "Insurance": [
+    "insurance",
+    "insurance expenses",
+    "insurance charges",
+    "insurance premium"
+  ],
+  "Transport Expenses": [
+    "transport expenses",
+    "transport",
+    "transportation charges",
+    "transport charges",
+    "carriage inward",
+    "carriage outward"
+  ],
+  "Other expenses": [
+    "other expenses",
+    "other manufacturing expenses",
+    "other manufacturing cost",
+    "miscellaneous expenses"
+  ],
+  "Selling Expenses": [
+    "selling expenses",
+    "selling & distribution",
+    "marketing expenses",
+    "selling and distribution expenses",
+    "business promotion",
+    "business promotion expenses"
+  ],
+  "Administrative Expenses": [
+    "administrative expenses",
+    "general and admin",
+    "general & administration",
+    "administrative & general expenses",
+    "professional & legal fees",
+    "professional fees",
+    "legal fees",
+    "travelling & conveyance",
+    "travelling and conveyance"
+  ],
+  "Operating Profit before interest": [
+    "operating profit before interest",
+    "operating profit",
+    "ebit",
+    "operating profit before tax"
+  ],
+  "Other interests": [
+    "other interest",
+    "other interests",
+    "interest on others",
+    "other interest paid",
+    "other interest charges"
+  ],
+  "Other Income": [
+    "other income",
+    "miscellaneous income",
+    "non operating income",
+    "non-operating income",
+    "add: other non operating income"
+  ],
+  "Other Expenses": [
+    "other expenses",
+    "other non operating expenses",
+    "deduct other non operating expenses",
+    "loss on sale of assets"
+  ],
+  "Interest/Dividend/Royalties": [
+    "interest income",
+    "interest earned",
+    "interest received",
+    "interest on fd",
+    "dividend income",
+    "dividend received",
+    "royalty income",
+    "royalties",
+    "interest/dividend/royalties etc..",
+    "interest on income tax refund"
+  ],
+  "Short Term loans from Applicant Bank": [
+    "cash credit from bank",
+    "cc from bank",
+    "cash credit",
+    "working capital loan",
+    "short term loans from applicant bank"
+  ],
+  "Short Term loans From Other banks": [
+    "short term borrowings from others",
+    "borrowings from other banks",
+    "other bank loans",
+    "working capital loan from other banks"
+  ],
+  "Other Statutory Liabilities": [
+    "other statutory liabilities",
+    "statutory liabilities",
+    "statutory dues payable",
+    "government dues payable",
+    "statutory dues",
+    "statutory liabilities (due within one year)",
+    "other statutory liab. (due within one year)"
+  ],
+  "Other term Liabilities": [
+    "other term liabilities",
+    "security deposits",
+    "term liabilities",
+    "long term liabilities"
+  ],
+  "Share Premium": [
+    "share premium",
+    "securities premium",
+    "share premium account",
+    "securities premium reserve"
+  ],
+  "Cash & Bank Balances": [
+    "cash & bank balances",
+    "cash and bank balances",
+    "cash and cash equivalents",
+    "cash in hand",
+    "bank balances",
+    "cash and bank statements"
+  ],
+  "Fixed Deposits with Banks": [
+    "fixed deposits",
+    "bank fixed deposits",
+    "term deposits",
+    "fixed deposit",
+    "bank balance other than cash and cash equivalent",
+    "other bank balances",
+    "other bank balance"
+  ],
+  "Deferred receivables": [
+    "deferred receivables",
+    "current deferred receivables",
+    "deferred receivables(due within one year)",
+    "unbilled receivables",
+    "unbilled revenue"
+  ],
+  "Advances to Suppliers": [
+    "advances to suppliers",
+    "advance to vendor",
+    "capital advance",
+    "advances to suppliers/transport"
+  ],
+  "Gross Block": [
+    "gross block",
+    "cost of assets",
+    "total gross block",
+    "property plant and equipment",
+    "tangible assets",
+    "gross block (land & building machinery"
+  ],
+  "Capital expenditure in work-in-process": [
+    "capital work in progress",
+    "cwip",
+    "capital work-in-progress",
+    "capital expenditure in work-in-process",
+    "add capital expenditure in work-in-process"
+  ],
+  "Investment in Others": [
+    "investment in others",
+    "non-current investments",
+    "unquoted equity instruments",
+    "investments in group companies"
+  ],
+  "Deferred Receivables": [
+    "deferred receivables",
+    "long term deferred receivables",
+    "non current deferred receivables",
+    "deferred receivables(maturng after a year)"
+  ],
+  "Security Deposits": [
+    "security deposit",
+    "security deposits",
+    "deposit for office",
+    "deposit for godown",
+    "rental deposit",
+    "deposit for let out"
+  ],
+  "Deferred Tax Asset": [
+    "deferred tax asset",
+    "dta",
+    "deferred tax",
+    "deferred tax assets",
+    "deferred tax asset (net)"
+  ],
+  "Advance Tax/TDS": [
+    "advance tax",
+    "advance tax tds",
+    "taxes paid in advance",
+    "income tax receivable",
+    "advance tax/tds"
+  ],
+  "Total Current Liabilities": [
+    "total current liabilities"
+  ],
+  "Total Term Liabilities": [
+    "total long-term liabilities",
+    "total non-current liabilities"
+  ],
+  "Sundry Creditors (Trade)": [
+    "trade payables",
+    "sundry creditors",
+    "creditors for goods"
+  ],
+  "Installments of term Loan": [
+    "current maturities of",
+    "current maturity of long term",
+    "installment due"
+  ],
+  "Other current Liabilities": [
+    "other current liabilities"
+  ],
+  "Long Term provisions": [
+    "long term provisions",
+    "provision for gratuity",
+    "provision for leave"
+  ],
+  "Term Loan from Bank": [
+    "term loan from bank",
+    "term loan",
+    "long term borrowings"
+  ],
+  "Unsecured Loans": [
+    "unsecured loans",
+    "loan from director",
+    "inter corporate deposit"
+  ],
+  "Unsecured Loans from Directors": [
+    "loan from directors",
+    "directors loan",
+    "loans from directors"
+  ],
+  "Total Outside Liabilities": [
+    "total outside liabilities",
+    "total debt",
+    "total liabilities"
+  ],
+  "Total Current Assets": [
+    "total current assets"
+  ],
+  "Total Assets": [
+    "total assets",
+    "total net assets"
+  ],
+  "Deferred receivables(due within one year)": [
+    "deferred receivables",
+    "current deferred receivables"
+  ],
+  "Domestic Receivables": [
+    "trade receivables",
+    "sundry debtors",
+    "debtors"
+  ],
+  "Finished Goods": [
+    "finished goods",
+    "stock of finished goods"
+  ],
+  "Stock in Process": [
+    "work in progress",
+    "work-in-progress",
+    "wip"
+  ],
+  "Imported Raw Material": [
+    "imported raw material",
+    "imported rm"
+  ],
+  "Indigenous Rawmaterial": [
+    "indigenous raw material",
+    "indigenous rm",
+    "domestic raw material"
+  ],
+  "Other Current Assets": [
+    "other current assets",
+    "prepaid expenses"
+  ],
+  "Net Block": [
+    "net block",
+    "written down value",
+    "net carrying value",
+    "property plant"
+  ],
+  "Depreciation to Date": [
+    "accumulated depreciation",
+    "depreciation to date",
+    "total depreciation till"
+  ],
+  "Deferred Receivables(Maturng after a year)": [
+    "long term deferred receivables",
+    "non current deferred receivables"
+  ],
+  "Net Working Capital": [
+    "net working capital",
+    "nwc"
+  ],
+  "Current Ratio": [
+    "current ratio"
+  ],
+  "Debt/Equity": [
+    "debt equity ratio",
+    "debt/equity"
+  ],
+  "Contingent Liabilities": [
+    "contingent liabilities",
+    "contingencies",
+    "off balance sheet"
+  ],
+  "Gratuity Liability": [
+    "gratuity liability",
+    "provision for gratuity",
+    "gratuity"
+  ],
+  "Interest on TL": [
+    "interest on term loan",
+    "interest on tl",
+    "bank interest"
+  ],
+  "Interest on CC": [
+    "interest on cc",
+    "interest on cash credit",
+    "interest on working capital"
+  ]
+}
